@@ -22,13 +22,14 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/prepare: updated 24 project files since the last release:
-  - dependencies (24)
+- [kc] kettle-jem/prepare: updated 25 project files since the last release:
+  - dependencies (25)
 
-- [kc] kettle-jem/template: updated 32 project files since the last release:
+- [kc] kettle-jem/template: updated 34 project files since the last release:
   - code and tests (3)
   - dependencies (6)
-  - other (1)
+  - documentation (1)
+  - other (2)
   - workflows (22)
 
 ### Deprecated
