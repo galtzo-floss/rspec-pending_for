@@ -7,5 +7,7 @@ Choose the option that best fits your use case:
 
 ## Copyright Notice
 
-- Copyright (c) 2015, 2017-2018, 2020-2022, 2025-2026 Peter H. Boling
+- Copyright (c) 2015 dblock
+- Copyright (c) 2015-2018, 2020-2022, 2025-2026 Peter H. Boling
+- Copyright (c) 2020 Utkarsh Gupta
 - Copyright (c) 2025 Annibelle Boling
