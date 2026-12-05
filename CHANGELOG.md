@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.30] - 2026-12-05
+
+- TAG: [v0.1.30][0.1.30t]
+- COVERAGE: 100.00% -- 99/99 lines in 6 files
+- BRANCH COVERAGE: 100.00% -- 43/43 branches in 6 files
+- 72.73% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 66 project files since the last release:
   - code and tests (3)
   - configuration (1)
@@ -48,8 +65,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
@@ -59,8 +74,6 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 - kettle-jem-template-20261204-003 - Replaced safe navigation (`spec&.version`) in `gemfiles/modular/style_local.gemfile` with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports `Lint/Syntax` errors on projects targeting Ruby < 2.3.
-
-### Security
 
 ## [0.1.29] - 2026-11-15
 
@@ -345,7 +358,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - Compatibility with truffleruby (maybe? not able to run it in CI yet)
 - Fixed compatibility with Ruby < 2
 
-[Unreleased]: https://github.com/galtzo-floss/rspec-pending_for/compare/v0.1.29...HEAD
+[Unreleased]: https://github.com/galtzo-floss/rspec-pending_for/compare/v0.1.30...HEAD
+[0.1.30]: https://github.com/galtzo-floss/rspec-pending_for/compare/v0.1.29...v0.1.30
+[0.1.30t]: https://github.com/galtzo-floss/rspec-pending_for/releases/tag/v0.1.30
 [0.1.29]: https://github.com/galtzo-floss/rspec-pending_for/compare/v0.1.28...v0.1.29
 [0.1.29t]: https://github.com/galtzo-floss/rspec-pending_for/releases/tag/v0.1.29
 [0.1.28]: https://github.com/galtzo-floss/rspec-pending_for/compare/v0.1.27...v0.1.28
