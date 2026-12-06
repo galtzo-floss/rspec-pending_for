@@ -22,10 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 21 project files since the last release:
-  - code and tests (1)
-  - workflows (20)
-
 ### Deprecated
 
 ### Removed
@@ -33,6 +29,19 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [0.1.31] - 2026-12-05
+
+- TAG: [v0.1.31][0.1.31t]
+- COVERAGE: 100.00% -- 99/99 lines in 6 files
+- BRANCH COVERAGE: 100.00% -- 43/43 branches in 6 files
+- 72.73% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 21 project files since the last release:
+  - code and tests (1)
+  - workflows (20)
 
 ## [0.1.30] - 2026-12-05
 
@@ -362,7 +371,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - Compatibility with truffleruby (maybe? not able to run it in CI yet)
 - Fixed compatibility with Ruby < 2
 
-[Unreleased]: https://github.com/galtzo-floss/rspec-pending_for/compare/v0.1.30...HEAD
+[Unreleased]: https://github.com/galtzo-floss/rspec-pending_for/compare/v0.1.31...HEAD
+[0.1.31]: https://github.com/galtzo-floss/rspec-pending_for/compare/v0.1.30...v0.1.31
+[0.1.31t]: https://github.com/galtzo-floss/rspec-pending_for/releases/tag/v0.1.31
 [0.1.30]: https://github.com/galtzo-floss/rspec-pending_for/compare/v0.1.29...v0.1.30
 [0.1.30t]: https://github.com/galtzo-floss/rspec-pending_for/releases/tag/v0.1.30
 [0.1.29]: https://github.com/galtzo-floss/rspec-pending_for/compare/v0.1.28...v0.1.29
